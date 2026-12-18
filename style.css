@@ -16,6 +16,7 @@
 html{
   scroll-behavior:smooth;
   -webkit-text-size-adjust:100%;
+  background:#0b1b2b;
 }
 
 body{
@@ -356,7 +357,7 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- footer ---------- */
 .footer{
-  background:#08131f;
+  background:#0b1b2b;
   color:rgba(255,255,255,.55);
   font-size:13px;
   padding:22px 0;
